@@ -2,7 +2,6 @@
 
 These are tools and a step-by-step guide for bringing back a Keysight (Agilent) InfiniiVision 4000 X-series oscilloscope that stops at boot because its main firmware image in NAND flash has an uncorrectable ECC error.
 
-The method doesn't open the case or touch the boot loaders. The scope's full operating system is sent over Ethernet into RAM and started from there. Once it's running, the normal USB firmware update rewrites the damaged image in flash.
 
 > **Disclaimer.** This project is not affiliated with or endorsed by Keysight Technologies. Use it at your own risk. Firmware files are **not** included: download them from Keysight.
 
